@@ -1,0 +1,5 @@
+D:\Aishwarya.Net\C#.NET\Practice\Assignment8InterfaceDi\S1ThroughMethodLib\bin\Debug\S1ThroughMethodLib.dll
+D:\Aishwarya.Net\C#.NET\Practice\Assignment8InterfaceDi\S1ThroughMethodLib\bin\Debug\S1ThroughMethodLib.pdb
+D:\Aishwarya.Net\C#.NET\Practice\Assignment8InterfaceDi\S1ThroughMethodLib\obj\Debug\S1ThroughMethodLib.dll
+D:\Aishwarya.Net\C#.NET\Practice\Assignment8InterfaceDi\S1ThroughMethodLib\obj\Debug\S1ThroughMethodLib.pdb
+D:\Aishwarya.Net\C#.NET\Practice\Assignment8InterfaceDi\S1ThroughMethodLib\obj\Debug\S1ThroughMethodLib.csprojResolveAssemblyReference.cache
